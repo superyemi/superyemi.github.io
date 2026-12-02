@@ -33,14 +33,14 @@
 
 > 🇨🇳 **大陆用户可直接访问，地址会不定期更新**
 
-* [优化线路1](https://xn--m53etvn2kab-ed3vy04durvtxd.solar-lfwh.com/)
-* [优化线路2](https://xn--cw7d9gtf3zb-0q8qo61du7q6p1a.solar-lfwh.com/)
-* [优化线路3](https://xn--hcpsju6zvyw-7i7ra622enz1e.solar-lfwh.com/)
-* [优化线路4](https://xn--jtewgruv9s6-km8qvdo7a808d.solar-lfwh.com/)
-* [优化线路5](https://xn--ekn7fruagj5-ik0sr03sosoz21g.dongsengames.net/)
-* [优化线路6](https://xn--as6hkmw72xc-7c1r510o8tiyks.dongsengames.net/)
-* [优化线路7](https://xn--tmu9gy7jhx3-7g7sn96ha0411o.dongsengames.net/)
-* [优化线路8](https://xn--x72gph3da9k-eq2uz779ao4c1q4h.dongsengames.net/)
+* [优化线路1](https://xn--6vswp3gqkydf-ft4sx80zl6n6t1l.solar-lfwh.com/)
+* [优化线路2](https://xn--7df3ayg6u5wv-fj60a244d22z5g1j.solar-lfwh.com/)
+* [优化线路3](https://xn--ejdva2mrbwf5-hs62av93mfzxaxx1a.solar-lfwh.com/)
+* [优化线路4](https://xn--w3ednya8tbgr-q431aa7241aed4h.solar-lfwh.com/)
+* [优化线路5](https://xn--8swavpy3frnb-n25vi95kztdrqi.dongsengames.net/)
+* [优化线路6](https://xn--e25jtgm67hy4-h86su844aickyr2a.dongsengames.net/)
+* [优化线路7](https://xn--fxwt6eu3pyzk-603tg9do89puic.dongsengames.net/)
+* [优化线路8](https://xn--n859cs4e7z6f-od2y95yd95opnvb.dongsengames.net/)
 
 > ⚠️ **请认准本仓库发布的地址。** 如果某个地址无法访问，请尝试其他地址或等待更新。
 
