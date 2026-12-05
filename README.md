@@ -33,14 +33,14 @@
 
 > 🇨🇳 **大陆用户可直接访问，地址会不定期更新**
 
-* [优化线路1](https://xn--q9ytmrc8nu-r82tq8j7u8pba.shengchenghuagong.com/)
-* [优化线路2](https://xn--dkgjyvznf3-sj2p126n2jdls9m.shengchenghuagong.com/)
-* [优化线路3](https://xn--ruw9xs5myn-8z2qm76qgryb6ozb.shengchenghuagong.com/)
-* [优化线路4](https://xn--j5drtcwv24-5w8re1q1v6ho9d.shengchenghuagong.com/)
-* [优化线路5](https://xn--pa7kmwu3qy-0y9pl36xkc0ba.fzidea.net/)
-* [优化线路6](https://xn--n35xug6k9w-br5pe1hg14bvu1a.fzidea.net/)
-* [优化线路7](https://xn--qnzdy2j8kr-9p3pu19mkmrux2n.fzidea.net/)
-* [优化线路8](https://xn--2epf5kxsg7-2j7r196dqhal441e.fzidea.net/)
+* [优化线路1](https://xn--7q4busj95ty3-4n5sh13feku9uk.shengchenghuagong.com/)
+* [优化线路2](https://xn--bt2h3vnjfdp9-ix4s168duqry45f.shengchenghuagong.com/)
+* [优化线路3](https://xn--ks2jvuryw6e5-9l5sgc31qw51d.shengchenghuagong.com/)
+* [优化线路4](https://xn--twm2ysbjkdag-sq3tq7zn14ayo5e.shengchenghuagong.com/)
+* [优化线路5](https://xn--xmhzrp35s7ca-si1t25g7ud486b.fzidea.net/)
+* [优化线路6](https://xn--s79gdbu243hf-8x4sw21s2p7f9eub.fzidea.net/)
+* [优化线路7](https://xn--9zu47bxc5rhs-ik7td18b9o3f1stc.fzidea.net/)
+* [优化线路8](https://xn--3j8bsewkpfvm-q45tg15l9l7dvt3f.fzidea.net/)
 
 > ⚠️ **请认准本仓库发布的地址。** 如果某个地址无法访问，请尝试其他地址或等待更新。
 
