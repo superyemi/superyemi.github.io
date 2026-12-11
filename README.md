@@ -33,14 +33,14 @@
 
 > 🇨🇳 **大陆用户可直接访问，地址会不定期更新**
 
-* [优化线路1](https://xn--2way9qfgzn5-vb0rh16cof5ept1h.baiducgzx.com/)
-* [优化线路2](https://xn--t4vhmkcbygj-0t3s888l3hbfy75b.baiducgzx.com/)
-* [优化线路3](https://xn--8qd5vbjn473-y06vv636au7qa5a.baiducgzx.com/)
-* [优化线路4](https://xn--9tejnfcaq4b-kk2ue697a8q1beyt.baiducgzx.com/)
-* [优化线路5](https://xn--54ktrzsfb8v-p18r34d160awus.whchuanbo.com/)
-* [优化线路6](https://xn--x78nhg4yebk-jd4yr5xhz6ap8h.whchuanbo.com/)
-* [优化线路7](https://xn--xhw32e8k6qd-zp8qk063ao89b2c9b.whchuanbo.com/)
-* [优化线路8](https://xn--gecjm7uy24q-901s611dgshl21a.whchuanbo.com/)
+* [优化线路1](https://xn--5hd9tay4gb3m-ft4sk30dj39d418h.baiducgzx.com/)
+* [优化线路2](https://xn--7sdjne2htf3p-ft4syprmr28u.baiducgzx.com/)
+* [优化线路3](https://xn--dvcu32pjbg9t-195s22o8rlfwc.baiducgzx.com/)
+* [优化线路4](https://xn--3fcygea2vjq8-tl6sl111e9ni47a.baiducgzx.com/)
+* [优化线路5](https://xn--7kn93mq8xhwt-9l5sm1e4x2j87i.whchuanbo.com/)
+* [优化线路6](https://xn--348h9kbg2dej-ie4zn62olhpa.whchuanbo.com/)
+* [优化线路7](https://xn--u5rwtfnm6ey3-rw4sh09ablcdz8l.whchuanbo.com/)
+* [优化线路8](https://xn--sx2aqnjhcy4m-m00x879dywae5l.whchuanbo.com/)
 
 > ⚠️ **请认准本仓库发布的地址。** 如果某个地址无法访问，请尝试其他地址或等待更新。
 
