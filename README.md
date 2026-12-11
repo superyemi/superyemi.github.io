@@ -33,14 +33,14 @@
 
 > 🇨🇳 **大陆用户可直接访问，地址会不定期更新**
 
-* [优化线路1](https://xn--5hd9tay4gb3m-ft4sk30dj39d418h.baiducgzx.com/)
-* [优化线路2](https://xn--7sdjne2htf3p-ft4syprmr28u.baiducgzx.com/)
-* [优化线路3](https://xn--dvcu32pjbg9t-195s22o8rlfwc.baiducgzx.com/)
-* [优化线路4](https://xn--3fcygea2vjq8-tl6sl111e9ni47a.baiducgzx.com/)
-* [优化线路5](https://xn--7kn93mq8xhwt-9l5sm1e4x2j87i.whchuanbo.com/)
-* [优化线路6](https://xn--348h9kbg2dej-ie4zn62olhpa.whchuanbo.com/)
-* [优化线路7](https://xn--u5rwtfnm6ey3-rw4sh09ablcdz8l.whchuanbo.com/)
-* [优化线路8](https://xn--sx2aqnjhcy4m-m00x879dywae5l.whchuanbo.com/)
+* [优化线路1](https://xn--t7dncuy4a2pj-9h3wo65i865brf7b.zylhszls.com/)
+* [优化线路2](https://xn--3kuqp5zayhfn-mj9wn60be6g599q.zylhszls.com/)
+* [优化线路3](https://xn--mgfdbkj93aq2-z35tt9d8u1a9it.zylhszls.com/)
+* [优化线路4](https://xn--wbdzm6cysfkp-q45tg15l9l7dvt3f.zylhszls.com/)
+* [优化线路5](https://xn--g9eyb64mvtnw-nc2ut6xv04dv30d.schxskj.com/)
+* [优化线路6](https://xn--2jehaug7nwmd-fl1w260cortvo5b.schxskj.com/)
+* [优化线路7](https://xn--qrve2hgzmw58-fc9ua9172ga.schxskj.com/)
+* [优化线路8](https://xn--btf892qkwx6y-9e2xg1xl6o7qg.schxskj.com/)
 
 > ⚠️ **请认准本仓库发布的地址。** 如果某个地址无法访问，请尝试其他地址或等待更新。
 
