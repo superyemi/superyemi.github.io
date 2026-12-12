@@ -33,14 +33,14 @@
 
 > 🇨🇳 **大陆用户可直接访问，地址会不定期更新**
 
-* [优化线路1](https://xn--t7dncuy4a2pj-9h3wo65i865brf7b.zylhszls.com/)
-* [优化线路2](https://xn--3kuqp5zayhfn-mj9wn60be6g599q.zylhszls.com/)
-* [优化线路3](https://xn--mgfdbkj93aq2-z35tt9d8u1a9it.zylhszls.com/)
-* [优化线路4](https://xn--wbdzm6cysfkp-q45tg15l9l7dvt3f.zylhszls.com/)
-* [优化线路5](https://xn--g9eyb64mvtnw-nc2ut6xv04dv30d.schxskj.com/)
-* [优化线路6](https://xn--2jehaug7nwmd-fl1w260cortvo5b.schxskj.com/)
-* [优化线路7](https://xn--qrve2hgzmw58-fc9ua9172ga.schxskj.com/)
-* [优化线路8](https://xn--btf892qkwx6y-9e2xg1xl6o7qg.schxskj.com/)
+* [优化线路1](https://xn--pvhyn9mk8t7-pq5vq41jutau405c.zylhszls.com/)
+* [优化线路2](https://xn--vhs32qekg8t-7n2slw9283bzkpb.zylhszls.com/)
+* [优化线路3](https://xn--pegtj7v5fns-mh7tl9tft0be98c.zylhszls.com/)
+* [优化线路4](https://xn--rafjngt2734-mh7te61a9n2bbnn.zylhszls.com/)
+* [优化线路5](https://xn--57m8nxcvysp-p38ws0g9fy60z.schxskj.com/)
+* [优化线路6](https://xn--xb6nmsq5gew-hx8v770l9evbw2g.schxskj.com/)
+* [优化线路7](https://xn--bmz36krevj7-lx8r628eoo2c0jyi.schxskj.com/)
+* [优化线路8](https://xn--vux2h4tzg5e-615yf4cv1ecyo.schxskj.com/)
 
 > ⚠️ **请认准本仓库发布的地址。** 如果某个地址无法访问，请尝试其他地址或等待更新。
 
