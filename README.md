@@ -33,14 +33,14 @@
 
 > 🇨🇳 **大陆用户可直接访问，地址会不定期更新**
 
-* [优化线路1](https://xn--rczmpw9gku3j-pv1xg30fjw5c0bn.fsjyjdoor.com/)
-* [优化线路2](https://xn--vm2gqrwf6b73-jm5tm10qooyeogza.fsjyjdoor.com/)
-* [优化线路3](https://xn--9vhjnqmdu458-ft4sw59bei2cclv.fsjyjdoor.com/)
-* [优化线路4](https://xn--425vgq8kunfm-l14spr810ew99d.fsjyjdoor.com/)
-* [优化线路5](https://xn--72bsv8h6xkf4-ob6tq92m3w8lvfta.huazhouren.net/)
-* [优化线路6](https://xn--mdzqp2xkrhyf-f33te88tpifqq0p.huazhouren.net/)
-* [优化线路7](https://xn--xysrvtdac64g-fc9ua9172ga.huazhouren.net/)
-* [优化线路8](https://xn--vytcqz2hpu7s-q92xn05d38ws5d.huazhouren.net/)
+* [优化线路1](https://5wg796yd3mxu.fsjyjdoor.com/)
+* [优化线路2](https://a47hrz5g8eyx.fsjyjdoor.com/)
+* [优化线路3](https://whgr65eaxjz2.fsjyjdoor.com/)
+* [优化线路4](https://pr892nq35vk7.fsjyjdoor.com/)
+* [优化线路5](https://4rw83qhe7apz.huazhouren.net/)
+* [优化线路6](https://7zajm4sdek5t.huazhouren.net/)
+* [优化线路7](https://d5mh8gawpytq.huazhouren.net/)
+* [优化线路8](https://akr8pgvw75c2.huazhouren.net/)
 
 > ⚠️ **请认准本仓库发布的地址。** 如果某个地址无法访问，请尝试其他地址或等待更新。
 
