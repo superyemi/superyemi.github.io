@@ -33,14 +33,14 @@
 
 > 🇨🇳 **大陆用户可直接访问，地址会不定期更新**
 
-* [优化线路1](https://xn---d9vk4jr6ymxb-2k61a907dgibiy33a.17paizhao.com/)
-* [优化线路2](https://xn---fak7gxvnt8z4-h50uo40vh1bdy3m.17paizhao.com/)
-* [优化线路3](https://xn---rkudnyxz4pe9-9w1u927m2tzc4u0j.17paizhao.com/)
-* [优化线路4](https://xn---gcxh5n837asd-vs1ux15h3ugmx1z.17paizhao.com/)
-* [优化线路5](https://xn---a8jgeufd574v-h50u003r4gam153b.twopointhole.com/)
-* [优化线路6](https://xn---pk7usmza6yrd-ob1ua255ka.twopointhole.com/)
-* [优化线路7](https://xn---fz8hpsxj2b4r-2b5vr34e1x5rr5d.twopointhole.com/)
-* [优化线路8](https://xn---a8mhqpyk3u6z-h50yz45j8q0gs98a.twopointhole.com/)
+* [优化线路1](https://7eaqyshvutwk.17paizhao.com/)
+* [优化线路2](https://k34nbgxsp8ay.17paizhao.com/)
+* [优化线路3](https://sq37dwe5fya4.17paizhao.com/)
+* [优化线路4](https://dxyc2zm6ujv4.17paizhao.com/)
+* [优化线路5](https://2wd4hcfz79x5.twopointhole.com/)
+* [优化线路6](https://mbt2yqxg3csv.twopointhole.com/)
+* [优化线路7](https://zphxeqtcymfu.twopointhole.com/)
+* [优化线路8](https://f3tq7mbjkzga.twopointhole.com/)
 
 > ⚠️ **请认准本仓库发布的地址。** 如果某个地址无法访问，请尝试其他地址或等待更新。
 
