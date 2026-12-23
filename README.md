@@ -1,6 +1,6 @@
-# 🌙 夜社X · 官方回家页
+# ?? 夜社X · 官方回家页
 
-## 📍 为什么需要这个页面？
+## ?? 为什么需要这个页面？
 
 由于网络环境、域名变更等原因，夜社的访问地址可能会发生变化。
 
@@ -14,44 +14,44 @@
 
 ---
 
-## 🔗 官方访问地址
+## ?? 官方访问地址
 
-### 🏠 回家计算器
+### ?? 回家计算器
 
-> 📟 **在计算器内输入代码进入：93743**
+> ?? **在计算器内输入代码进入：93743**
 
-* [yesx.cc](https://yesx.cc/)
+* [yesx.me](https://yesx.me/)
 
-### 🚀 主站
+### ?? 主站
 
-> 🌐 **大陆用户访问主站需要使用VPN梯子**
+> ?? **大陆用户访问主站需要使用VPN梯子**
 
 * [yeshex.com](https://yeshex.com/)
 * [xyeshe.com](https://xyeshe.com/)
 
-### 🛡️ 备用地址
+### ??️ 备用地址
 
-> 🇨🇳 **大陆用户可直接访问，地址会不定期更新**
+> ???? **大陆用户可直接访问，地址会不定期更新**
 
-* [优化线路1](https://xn---47qy89hkbv6w-vm3um0qu35bhr1a.zengsuji365.com/)
-* [优化线路2](https://xn---8df7x942bpwj-220u0532c6o7cxp0b.zengsuji365.com/)
-* [优化线路3](https://xn---yb9f2xandu4m-2z3z870dor0az2c.zengsuji365.com/)
-* [优化线路4](https://xn---2qcwmf7gnd85-9z0um07ypdubbqa.zengsuji365.com/)
-* [优化线路5](https://xn---5yfrtzj3ux4s-2y2zomv506b32xb.bazhakecoffee.com/)
-* [优化线路6](https://xn---wvgkrbhsteuy-9w38aoy0aba3042c.bazhakecoffee.com/)
-* [优化线路7](https://xn---dx3pfknbjavm-2y2z911fwn7abjh.bazhakecoffee.com/)
-* [优化线路8](https://xn---43kvwrsy68fj-9w5zz5ax47ujl3d.bazhakecoffee.com/)
+* [优化线路1](https://xn---wzgb257f4m-w66rk32kg5c417u.zengsuji365.com/)
+* [优化线路2](https://xn---5sqh6xw4ey-km8qm98nte3a897a.zengsuji365.com/)
+* [优化线路3](https://xn---thzej7r2q9-909qx51iwv4di72h.zengsuji365.com/)
+* [优化线路4](https://xn---bp2xjytnad-h67w747s8ixbwpt.zengsuji365.com/)
+* [优化线路5](https://xn---8jtrfkmdy2-cb7r72jm93uz7zc.bazhakecoffee.com/)
+* [优化线路6](https://xn---a86hnrk3m7-0q8qv86avp4edzxg.bazhakecoffee.com/)
+* [优化线路7](https://xn---xmnr93wkd5-ip7tq74eba9982j.bazhakecoffee.com/)
+* [优化线路8](https://xn---5faxbcshqj-7y9qw37kb64aobt.bazhakecoffee.com/)
 
 > ⚠️ **请认准本仓库发布的地址。** 如果某个地址无法访问，请尝试其他地址或等待更新。
 
 
 ---
 
-## 🎬 夜社有什么？
+## ?? 夜社有什么？
 
 夜社不仅仅是一个资源站，更提供丰富的娱乐内容与 AI 工具。
 
-### 📺 视频
+### ?? 视频
 
 * 擦边短剧
 * 国产视频
@@ -59,35 +59,35 @@
 * H动漫
 * 更多精选视频资源
 
-### 📚 内容
+### ?? 内容
 
-* 📖 长篇/短篇/成人小说
-* 🎧 艳曲/骚麦/有声小说
-* 📸 秀人/私房/COS写真
-* 📕 韩国/日本/3D漫画
-* 🎬 黄果/蜜月/AI短剧
+* ?? 长篇/短篇/成人小说
+* ?? 艳曲/骚麦/有声小说
+* ?? 秀人/私房/COS写真
+* ?? 韩国/日本/3D漫画
+* ?? 黄果/蜜月/AI短剧
 
 资源持续更新，内容丰富。
 
 ---
 
-## 🤖 夜社 AI
+## ?? 夜社 AI
 
 夜社还提供多种 AI 工具，可以直接在线使用。
 
-### 🎨 AI 绘图
+### ?? AI 绘图
 
 输入自己的想法，让 AI 帮你生成图片，支持自定义提示词，让创作更加自由。
 
-### 👗 AI 换装
+### ?? AI 换装
 
 上传图片，使用 AI 尝试不同服装与风格，支持自定义提示词，进一步调整生成效果。
 
-### 👤 AI 换脸
+### ?? AI 换脸
 
 使用 AI 进行人脸替换，让图片创作更加灵活。
 
-### 💬 AI 聊天
+### ?? AI 聊天
 
 多种 AI 模型与角色可选，支持自由聊天互动。
 
@@ -103,7 +103,7 @@
 
 ---
 
-## 📌 温馨提示
+## ?? 温馨提示
 
 * 夜社最新网址会持续更新
 * 请认准本仓库发布的最新地址
@@ -112,7 +112,7 @@
 
 ---
 
-## 🌙 夜社
+## ?? 夜社
 
 **内容 · AI · 娱乐**
 
