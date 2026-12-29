@@ -33,14 +33,14 @@
 
 > ???? **大陆用户可直接访问，地址会不定期更新**
 
-* [优化线路1](https://xn---58r3xvdcyqtu-vy7vt05x4n5cboue.zengsuji365.com/)
-* [优化线路2](https://xn---h8kr34a5xecz-9n8vp41dxt1a7p0g.zengsuji365.com/)
-* [优化线路3](https://xn---59zgj8fh2csd-og8yuf4417bdj6c.zengsuji365.com/)
-* [优化线路4](https://xn---fhdckxtjb5qw-hl0y436imkulj1l.zengsuji365.com/)
-* [优化线路5](https://xn---aw7hfmu96jng-vx0v3453exjh64z.bazhakecoffee.com/)
-* [优化线路6](https://xn---s69b2wuxkmar-9e7wt78b7r4dj76d.bazhakecoffee.com/)
-* [优化线路7](https://xn---7wnuh4cgdfra-vm3we07dgzx84p.bazhakecoffee.com/)
-* [优化线路8](https://xn---4ycjmsrfb2nx-hr8ve07m7nbi408b.bazhakecoffee.com/)
+* [优化线路1](https://xn---9ejpzmudhqx-h86s775i0c4bvv9e.zengsuji365.com/)
+* [优化线路2](https://xn---z6twfbas239-is6ss28i3whiu9m.zengsuji365.com/)
+* [优化线路3](https://xn---sqf8mzncy4j-ev7s420wi53flvpa.zengsuji365.com/)
+* [优化线路4](https://xn---3ymx8f9s4pz-di6to0reoa640q.zengsuji365.com/)
+* [优化线路5](https://xn---4peb72hwvz3-l14spr810ew99d.bazhakecoffee.com/)
+* [优化线路6](https://xn---atfyn8xm96p-1r0u639gjea80h.bazhakecoffee.com/)
+* [优化线路7](https://xn---3c5q2ax8gwz-5g7te60cn4g126a.bazhakecoffee.com/)
+* [优化线路8](https://xn---gmdkb8ucavr-0v4si00dyj2mq5e.bazhakecoffee.com/)
 
 > ⚠️ **请认准本仓库发布的地址。** 如果某个地址无法访问，请尝试其他地址或等待更新。
 
