@@ -33,14 +33,14 @@
 
 > ???? **大陆用户可直接访问，地址会不定期更新**
 
-* [优化线路1](https://6bw34hxd9j5sa.zengsuji365.com/)
-* [优化线路2](https://ydx3rq49z7u5b.zengsuji365.com/)
-* [优化线路3](https://5anmw2dxq47cg.zengsuji365.com/)
-* [优化线路4](https://nvetuyahpds3z.zengsuji365.com/)
-* [优化线路5](https://tkvyehafw5sxb.bazhakecoffee.com/)
-* [优化线路6](https://7fj8ecmz42psw.bazhakecoffee.com/)
-* [优化线路7](https://xbht2cu96pfd4.bazhakecoffee.com/)
-* [优化线路8](https://n7afvp9tsub43.bazhakecoffee.com/)
+* [优化线路1](https://snaufrqd3g7k.zengsuji365.com/)
+* [优化线路2](https://nqcx4h79tsup.zengsuji365.com/)
+* [优化线路3](https://rf3ab7u4eghp.zengsuji365.com/)
+* [优化线路4](https://8wqtnsaey536.zengsuji365.com/)
+* [优化线路5](https://tzsd2vy9b8xm.bazhakecoffee.com/)
+* [优化线路6](https://f8p7z5ta394w.bazhakecoffee.com/)
+* [优化线路7](https://rzmjyw6pns79.bazhakecoffee.com/)
+* [优化线路8](https://9zd3ew6rgs4v.bazhakecoffee.com/)
 
 > ⚠️ **请认准本仓库发布的地址。** 如果某个地址无法访问，请尝试其他地址或等待更新。
 
